@@ -76,6 +76,11 @@ body {
 body.playing {
   background: #feffff;
 }
+body {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
 
 
 .menu-btn::before {
