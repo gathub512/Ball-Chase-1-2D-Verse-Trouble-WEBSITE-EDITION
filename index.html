@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="icon" href="hook.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="mainmenu">
+    <div class="menu-frame">
+      <img src="thumbnail.png" alt="Main menu" class="thumbnail">
+
+      <div class="menu-buttons">
+        <button type="button" class="menu-btn play">Play</button>
+        <button type="button" class="menu-btn options">Options</button>
+        <button type="button" class="menu-btn exit">Exit</button>
+      </div>
+    </div>
+  </div>
+  <div class="hud">
+  <span>Health: <strong id="health-val"></strong></span>
+  <span>Time: <strong id="time-val">0.0s</strong></span>
+</div>
+
+
+  <img src="circle.svg" alt="Player" class="player">
+  <img src="Square.svg" alt="Square" class="square">
+  <audio id="menu-music" src="Cullen House.wav" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
