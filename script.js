@@ -59,11 +59,27 @@ onkeydown = (e) => {
   }
 };
 onkeyup = (e) => keys.delete(e.code);
-onpointerdown = (e) => {
+window.addEventListener("pointerdown", (e) => {
+  if (e.target.closest("button")) return;
   holding = true;
   holdX = e.clientX;
   holdY = e.clientY;
-};
+});
+
+window.addEventListener("pointermove", (e) => {
+  if (!holding) return;
+  holdX = e.clientX;
+  holdY = e.clientY;
+});
+
+window.addEventListener("pointerup", () => {
+  holding = false;
+});
+
+window.addEventListener("pointercancel", () => {
+  holding = false;
+});
+ 
 onpointermove = (e) => {
   if (holding) {
     holdX = e.clientX;
